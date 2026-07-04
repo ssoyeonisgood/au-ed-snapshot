@@ -1,0 +1,17 @@
+# Python
+.venv/
+.venv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (raw files can be large; keep reference + processed samples if you choose)
+data/raw/*
+!data/raw/.gitkeep
+
+# Power BI
+*.pbix
+
+# OS / editor
+.DS_Store
+Thumbs.db
