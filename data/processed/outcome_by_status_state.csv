@@ -1,0 +1,91 @@
+episode_end_status,state,measure,value,report_year,table_id,scope
+Admitted to this hospital,NSW,Presentations,788802.0,2024-25,4.13,states
+Departed without being admitted or referred,NSW,Presentations,1993956.0,2024-25,4.13,states
+Referred to another hospital for admission,NSW,Presentations,77823.0,2024-25,4.13,states
+Did not wait,NSW,Presentations,126317.0,2024-25,4.13,states
+Left at own risk,NSW,Presentations,141505.0,2024-25,4.13,states
+Died in emergency department,NSW,Presentations,2312.0,2024-25,4.13,states
+Dead on arrival,NSW,Presentations,1317.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",NSW,Presentations,28117.0,2024-25,4.13,states
+Not reported,NSW,Presentations,324.0,2024-25,4.13,states
+Total,NSW,Presentations,3160473.0,2024-25,4.13,states
+Admitted to this hospital,Vic,Presentations,742650.0,2024-25,4.13,states
+Departed without being admitted or referred,Vic,Presentations,1020831.0,2024-25,4.13,states
+Referred to another hospital for admission,Vic,Presentations,29139.0,2024-25,4.13,states
+Did not wait,Vic,Presentations,104679.0,2024-25,4.13,states
+Left at own risk,Vic,Presentations,79762.0,2024-25,4.13,states
+Died in emergency department,Vic,Presentations,1147.0,2024-25,4.13,states
+Dead on arrival,Vic,Presentations,59.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",Vic,Presentations,0.0,2024-25,4.13,states
+Not reported,Vic,Presentations,0.0,2024-25,4.13,states
+Total,Vic,Presentations,1978267.0,2024-25,4.13,states
+Admitted to this hospital,Qld,Presentations,603356.0,2024-25,4.13,states
+Departed without being admitted or referred,Qld,Presentations,982847.0,2024-25,4.13,states
+Referred to another hospital for admission,Qld,Presentations,19208.0,2024-25,4.13,states
+Did not wait,Qld,Presentations,52099.0,2024-25,4.13,states
+Left at own risk,Qld,Presentations,105312.0,2024-25,4.13,states
+Died in emergency department,Qld,Presentations,916.0,2024-25,4.13,states
+Dead on arrival,Qld,Presentations,9.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",Qld,Presentations,3092.0,2024-25,4.13,states
+Not reported,Qld,Presentations,0.0,2024-25,4.13,states
+Total,Qld,Presentations,1766839.0,2024-25,4.13,states
+Admitted to this hospital,WA,Presentations,246309.0,2024-25,4.13,states
+Departed without being admitted or referred,WA,Presentations,654800.0,2024-25,4.13,states
+Referred to another hospital for admission,WA,Presentations,18267.0,2024-25,4.13,states
+Did not wait,WA,Presentations,78724.0,2024-25,4.13,states
+Left at own risk,WA,Presentations,18707.0,2024-25,4.13,states
+Died in emergency department,WA,Presentations,660.0,2024-25,4.13,states
+Dead on arrival,WA,Presentations,0.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",WA,Presentations,9421.0,2024-25,4.13,states
+Not reported,WA,Presentations,129.0,2024-25,4.13,states
+Total,WA,Presentations,1027017.0,2024-25,4.13,states
+Admitted to this hospital,SA,Presentations,180697.0,2024-25,4.13,states
+Departed without being admitted or referred,SA,Presentations,364154.0,2024-25,4.13,states
+Referred to another hospital for admission,SA,Presentations,12626.0,2024-25,4.13,states
+Did not wait,SA,Presentations,25513.0,2024-25,4.13,states
+Left at own risk,SA,Presentations,24441.0,2024-25,4.13,states
+Died in emergency department,SA,Presentations,281.0,2024-25,4.13,states
+Dead on arrival,SA,Presentations,1.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",SA,Presentations,15159.0,2024-25,4.13,states
+Not reported,SA,Presentations,4.0,2024-25,4.13,states
+Total,SA,Presentations,622876.0,2024-25,4.13,states
+Admitted to this hospital,Tas,Presentations,55034.0,2024-25,4.13,states
+Departed without being admitted or referred,Tas,Presentations,117473.0,2024-25,4.13,states
+Referred to another hospital for admission,Tas,Presentations,939.0,2024-25,4.13,states
+Did not wait,Tas,Presentations,7615.0,2024-25,4.13,states
+Left at own risk,Tas,Presentations,1737.0,2024-25,4.13,states
+Died in emergency department,Tas,Presentations,175.0,2024-25,4.13,states
+Dead on arrival,Tas,Presentations,4.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",Tas,Presentations,141.0,2024-25,4.13,states
+Not reported,Tas,Presentations,2.0,2024-25,4.13,states
+Total,Tas,Presentations,183120.0,2024-25,4.13,states
+Admitted to this hospital,ACT,Presentations,72060.0,2024-25,4.13,states
+Departed without being admitted or referred,ACT,Presentations,86926.0,2024-25,4.13,states
+Referred to another hospital for admission,ACT,Presentations,1487.0,2024-25,4.13,states
+Did not wait,ACT,Presentations,4669.0,2024-25,4.13,states
+Left at own risk,ACT,Presentations,2387.0,2024-25,4.13,states
+Died in emergency department,ACT,Presentations,71.0,2024-25,4.13,states
+Dead on arrival,ACT,Presentations,0.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",ACT,Presentations,0.0,2024-25,4.13,states
+Not reported,ACT,Presentations,3.0,2024-25,4.13,states
+Total,ACT,Presentations,167603.0,2024-25,4.13,states
+Admitted to this hospital,NT,Presentations,60934.0,2024-25,4.13,states
+Departed without being admitted or referred,NT,Presentations,102948.0,2024-25,4.13,states
+Referred to another hospital for admission,NT,Presentations,4316.0,2024-25,4.13,states
+Did not wait,NT,Presentations,17162.0,2024-25,4.13,states
+Left at own risk,NT,Presentations,2709.0,2024-25,4.13,states
+Died in emergency department,NT,Presentations,37.0,2024-25,4.13,states
+Dead on arrival,NT,Presentations,11.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",NT,Presentations,0.0,2024-25,4.13,states
+Not reported,NT,Presentations,0.0,2024-25,4.13,states
+Total,NT,Presentations,188117.0,2024-25,4.13,states
+Admitted to this hospital,Total,Presentations,2749842.0,2024-25,4.13,states
+Departed without being admitted or referred,Total,Presentations,5323935.0,2024-25,4.13,states
+Referred to another hospital for admission,Total,Presentations,163805.0,2024-25,4.13,states
+Did not wait,Total,Presentations,416778.0,2024-25,4.13,states
+Left at own risk,Total,Presentations,376560.0,2024-25,4.13,states
+Died in emergency department,Total,Presentations,5599.0,2024-25,4.13,states
+Dead on arrival,Total,Presentations,1401.0,2024-25,4.13,states
+"Registered, advised of another health care service and left without being attended to",Total,Presentations,55930.0,2024-25,4.13,states
+Not reported,Total,Presentations,462.0,2024-25,4.13,states
+Total,Total,Presentations,9094312.0,2024-25,4.13,states

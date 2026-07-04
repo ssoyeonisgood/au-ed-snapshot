@@ -1,0 +1,79 @@
+triage_category,remoteness,measure,value,report_year,table_id,scope
+Resuscitation,Major cities,Presentations,57873.0,2024-25,3.3,national
+Emergency,Major cities,Presentations,1054243.0,2024-25,3.3,national
+Urgent,Major cities,Presentations,2421214.0,2024-25,3.3,national
+Semi-urgent,Major cities,Presentations,1736582.0,2024-25,3.3,national
+Non-urgent,Major cities,Presentations,250728.0,2024-25,3.3,national
+Total,Major cities,Presentations,5522409.0,2024-25,3.3,national
+Resuscitation,Major cities,"Age-standardised rate per 1,000 population",2.7776110561,2024-25,3.3,national
+Emergency,Major cities,"Age-standardised rate per 1,000 population",52.411913703,2024-25,3.3,national
+Urgent,Major cities,"Age-standardised rate per 1,000 population",122.01361486,2024-25,3.3,national
+Semi-urgent,Major cities,"Age-standardised rate per 1,000 population",90.567477473,2024-25,3.3,national
+Non-urgent,Major cities,"Age-standardised rate per 1,000 population",13.082717374,2024-25,3.3,national
+Total,Major cities,"Age-standardised rate per 1,000 population",280.94385436,2024-25,3.3,national
+Total,Major cities,Presentation rate ratio,0.8397686972080765,2024-25,3.3,national
+Resuscitation,Inner regional,Presentations,14306.0,2024-25,3.3,national
+Emergency,Inner regional,Presentations,327171.0,2024-25,3.3,national
+Urgent,Inner regional,Presentations,796312.0,2024-25,3.3,national
+Semi-urgent,Inner regional,Presentations,715175.0,2024-25,3.3,national
+Non-urgent,Inner regional,Presentations,155322.0,2024-25,3.3,national
+Total,Inner regional,Presentations,2008940.0,2024-25,3.3,national
+Resuscitation,Inner regional,"Age-standardised rate per 1,000 population",2.761023765,2024-25,3.3,national
+Emergency,Inner regional,"Age-standardised rate per 1,000 population",64.769346373,2024-25,3.3,national
+Urgent,Inner regional,"Age-standardised rate per 1,000 population",165.36976397,2024-25,3.3,national
+Semi-urgent,Inner regional,"Age-standardised rate per 1,000 population",156.74978429,2024-25,3.3,national
+Non-urgent,Inner regional,"Age-standardised rate per 1,000 population",34.038431558,2024-25,3.3,national
+Total,Inner regional,"Age-standardised rate per 1,000 population",423.83640985,2024-25,3.3,national
+Total,Inner regional,Presentation rate ratio,1.266888540914666,2024-25,3.3,national
+Resuscitation,Outer regional,Presentations,7327.0,2024-25,3.3,national
+Emergency,Outer regional,Presentations,139825.0,2024-25,3.3,national
+Urgent,Outer regional,Presentations,360268.0,2024-25,3.3,national
+Semi-urgent,Outer regional,Presentations,360717.0,2024-25,3.3,national
+Non-urgent,Outer regional,Presentations,86274.0,2024-25,3.3,national
+Total,Outer regional,Presentations,954881.0,2024-25,3.3,national
+Resuscitation,Outer regional,"Age-standardised rate per 1,000 population",3.2357082748,2024-25,3.3,national
+Emergency,Outer regional,"Age-standardised rate per 1,000 population",61.975726424,2024-25,3.3,national
+Urgent,Outer regional,"Age-standardised rate per 1,000 population",167.13390136,2024-25,3.3,national
+Semi-urgent,Outer regional,"Age-standardised rate per 1,000 population",174.71122453,2024-25,3.3,national
+Non-urgent,Outer regional,"Age-standardised rate per 1,000 population",40.69492826,2024-25,3.3,national
+Total,Outer regional,"Age-standardised rate per 1,000 population",447.97576184,2024-25,3.3,national
+Total,Outer regional,Presentation rate ratio,1.3390434282969461,2024-25,3.3,national
+Resuscitation,Remote,Presentations,1392.0,2024-25,3.3,national
+Emergency,Remote,Presentations,24689.0,2024-25,3.3,national
+Urgent,Remote,Presentations,61672.0,2024-25,3.3,national
+Semi-urgent,Remote,Presentations,86121.0,2024-25,3.3,national
+Non-urgent,Remote,Presentations,24080.0,2024-25,3.3,national
+Total,Remote,Presentations,198002.0,2024-25,3.3,national
+Resuscitation,Remote,"Age-standardised rate per 1,000 population",4.5828116773,2024-25,3.3,national
+Emergency,Remote,"Age-standardised rate per 1,000 population",81.060234006,2024-25,3.3,national
+Urgent,Remote,"Age-standardised rate per 1,000 population",205.11289735,2024-25,3.3,national
+Semi-urgent,Remote,"Age-standardised rate per 1,000 population",291.55234575,2024-25,3.3,national
+Non-urgent,Remote,"Age-standardised rate per 1,000 population",81.032155936,2024-25,3.3,national
+Total,Remote,"Age-standardised rate per 1,000 population",663.49997147,2024-25,3.3,national
+Total,Remote,Presentation rate ratio,1.9832664000009834,2024-25,3.3,national
+Resuscitation,Very remote,Presentations,1051.0,2024-25,3.3,national
+Emergency,Very remote,Presentations,17362.0,2024-25,3.3,national
+Urgent,Very remote,Presentations,40128.0,2024-25,3.3,national
+Semi-urgent,Very remote,Presentations,56257.0,2024-25,3.3,national
+Non-urgent,Very remote,Presentations,16923.0,2024-25,3.3,national
+Total,Very remote,Presentations,131730.0,2024-25,3.3,national
+Resuscitation,Very remote,"Age-standardised rate per 1,000 population",5.5845165582,2024-25,3.3,national
+Emergency,Very remote,"Age-standardised rate per 1,000 population",91.24635343,2024-25,3.3,national
+Urgent,Very remote,"Age-standardised rate per 1,000 population",209.65035087,2024-25,3.3,national
+Semi-urgent,Very remote,"Age-standardised rate per 1,000 population",290.87842283,2024-25,3.3,national
+Non-urgent,Very remote,"Age-standardised rate per 1,000 population",88.134605654,2024-25,3.3,national
+Total,Very remote,"Age-standardised rate per 1,000 population",685.54185121,2024-25,3.3,national
+Total,Very remote,Presentation rate ratio,2.0491517373949746,2024-25,3.3,national
+Resuscitation,Total,Presentations,86831.0,2024-25,3.3,national
+Emergency,Total,Presentations,1608414.0,2024-25,3.3,national
+Urgent,Total,Presentations,3789676.0,2024-25,3.3,national
+Semi-urgent,Total,Presentations,3050990.0,2024-25,3.3,national
+Non-urgent,Total,Presentations,555221.0,2024-25,3.3,national
+Total,Total,Presentations,9094312.0,2024-25,3.3,national
+Resuscitation,Total,"Age-standardised rate per 1,000 population",2.9987435362,2024-25,3.3,national
+Emergency,Total,"Age-standardised rate per 1,000 population",57.304085757,2024-25,3.3,national
+Urgent,Total,"Age-standardised rate per 1,000 population",137.97853033,2024-25,3.3,national
+Semi-urgent,Total,"Age-standardised rate per 1,000 population",115.27735595,2024-25,3.3,national
+Non-urgent,Total,"Age-standardised rate per 1,000 population",20.871077786,2024-25,3.3,national
+Total,Total,"Age-standardised rate per 1,000 population",334.54909107,2024-25,3.3,national
+Total,Total,Presentation rate ratio,1.0,2024-25,3.3,national

@@ -1,0 +1,37 @@
+triage_category,remoteness,measure,value,report_year,table_id,scope
+Resuscitation,Major cities,Median waiting time (minutes),0.0,2024-25,5.4,national
+Emergency,Major cities,Median waiting time (minutes),7.0,2024-25,5.4,national
+Urgent,Major cities,Median waiting time (minutes),22.0,2024-25,5.4,national
+Semi-urgent,Major cities,Median waiting time (minutes),30.0,2024-25,5.4,national
+Non-urgent,Major cities,Median waiting time (minutes),27.0,2024-25,5.4,national
+Total,Major cities,Median waiting time (minutes),18.0,2024-25,5.4,national
+Resuscitation,Inner regional,Median waiting time (minutes),0.0,2024-25,5.4,national
+Emergency,Inner regional,Median waiting time (minutes),8.0,2024-25,5.4,national
+Urgent,Inner regional,Median waiting time (minutes),23.0,2024-25,5.4,national
+Semi-urgent,Inner regional,Median waiting time (minutes),28.0,2024-25,5.4,national
+Non-urgent,Inner regional,Median waiting time (minutes),21.0,2024-25,5.4,national
+Total,Inner regional,Median waiting time (minutes),19.0,2024-25,5.4,national
+Resuscitation,Outer regional,Median waiting time (minutes),0.0,2024-25,5.4,national
+Emergency,Outer regional,Median waiting time (minutes),7.0,2024-25,5.4,national
+Urgent,Outer regional,Median waiting time (minutes),19.0,2024-25,5.4,national
+Semi-urgent,Outer regional,Median waiting time (minutes),27.0,2024-25,5.4,national
+Non-urgent,Outer regional,Median waiting time (minutes),17.0,2024-25,5.4,national
+Total,Outer regional,Median waiting time (minutes),17.0,2024-25,5.4,national
+Resuscitation,Remote,Median waiting time (minutes),0.0,2024-25,5.4,national
+Emergency,Remote,Median waiting time (minutes),6.0,2024-25,5.4,national
+Urgent,Remote,Median waiting time (minutes),18.0,2024-25,5.4,national
+Semi-urgent,Remote,Median waiting time (minutes),28.0,2024-25,5.4,national
+Non-urgent,Remote,Median waiting time (minutes),18.0,2024-25,5.4,national
+Total,Remote,Median waiting time (minutes),18.0,2024-25,5.4,national
+Resuscitation,Very remote,Median waiting time (minutes),0.0,2024-25,5.4,national
+Emergency,Very remote,Median waiting time (minutes),7.0,2024-25,5.4,national
+Urgent,Very remote,Median waiting time (minutes),18.0,2024-25,5.4,national
+Semi-urgent,Very remote,Median waiting time (minutes),26.0,2024-25,5.4,national
+Non-urgent,Very remote,Median waiting time (minutes),20.0,2024-25,5.4,national
+Total,Very remote,Median waiting time (minutes),18.0,2024-25,5.4,national
+Resuscitation,Total,Median waiting time (minutes),0.0,2024-25,5.4,national
+Emergency,Total,Median waiting time (minutes),7.0,2024-25,5.4,national
+Urgent,Total,Median waiting time (minutes),22.0,2024-25,5.4,national
+Semi-urgent,Total,Median waiting time (minutes),29.0,2024-25,5.4,national
+Non-urgent,Total,Median waiting time (minutes),23.0,2024-25,5.4,national
+Total,Total,Median waiting time (minutes),18.0,2024-25,5.4,national
